@@ -1,0 +1,24 @@
+{
+  "name": "ls",
+  "version": "1.0.0",
+  "description": "Income - то, что я положил на вклад  Spendings - то, что снял со вклада, получиться, что у меня будет как бы заработок с возврата денег на счет и трата с его снятия # WHAT IS IT? - django db + api (tastypie) - react components - finance app for people who cares about privacy and features then just styling and useless crap",
+  "homepage": "https://github.com/KonuhovAND/django_react_spendings#readme",
+  "bugs": {
+    "url": "https://github.com/KonuhovAND/django_react_spendings/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KonuhovAND/django_react_spendings.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "package-lock.json": "^1.0.0"
+  },
+  "devDependencies": {}
+}
