@@ -1,7 +1,10 @@
-from django.http import JsonResponse
-from app.models import Category_income, Category_spend, Income, Spending
-from django.utils import timezone
 from datetime import timedelta
+
+from django.http import JsonResponse
+from django.utils import timezone
+
+from app.models import Category_income, Category_spend, Income, Spending
+
 # Create your views here.
 
 
